@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="100%" stop-color="#0e1430"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg3)"/>
+  <circle cx="640" cy="110" r="150" fill="#06b6d4" fill-opacity="0.14"/>
+  <circle cx="140" cy="370" r="150" fill="#3b82f6" fill-opacity="0.14"/>
+  <rect x="44" y="42" width="712" height="396" rx="16" fill="#0d1529" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="44" rx="16" fill="#121e36"/>
+  <circle cx="72" cy="64" r="6" fill="#ef4444" fill-opacity="0.8"/>
+  <circle cx="94" cy="64" r="6" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="116" cy="64" r="6" fill="#10b981" fill-opacity="0.8"/>
+  <text x="148" y="69" fill="#94a3b8" font-family="monospace" font-size="13">medipredict-ai / clinical-insights</text>
+
+  <!-- Health Feature Cards -->
+  <rect x="74" y="114" width="210" height="136" rx="12" fill="#111d36" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="96" y="146" fill="#a5f3fc" font-family="monospace" font-size="11">INPUT PARAMETERS</text>
+  <rect x="96" y="164" width="166" height="14" rx="7" fill="#1e293b"/>
+  <rect x="96" y="188" width="142" height="14" rx="7" fill="#1e293b"/>
+  <rect x="96" y="212" width="154" height="14" rx="7" fill="#1e293b"/>
+
+  <rect x="74" y="270" width="210" height="136" rx="12" fill="#111d36" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <text x="96" y="302" fill="#93c5fd" font-family="monospace" font-size="11">PREPROCESSING</text>
+  <rect x="96" y="320" width="166" height="30" rx="8" fill="#0b1120"/>
+  <text x="110" y="340" fill="#cbd5e1" font-family="monospace" font-size="11">StandardScaler &amp; Impute</text>
+  <rect x="96" y="362" width="166" height="24" rx="8" fill="#06b6d4" fill-opacity="0.18"/>
+  <text x="118" y="378" fill="#67e8f9" font-family="sans-serif" font-size="11">Validated Features</text>
+
+  <!-- Main Predictive Panel -->
+  <rect x="308" y="114" width="418" height="292" rx="12" fill="#111d36" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="334" y="146" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Predictive Health Risk Analysis</text>
+
+  <path d="M336 248 L385 248 L404 206 L426 286 L450 222 L472 248 L545 248 L565 196 L588 278 L612 248 L698 248" stroke="url(#pulse)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="334" y="314" width="174" height="66" rx="10" fill="#0b1120" stroke="#06b6d4" stroke-opacity="0.3"/>
+  <text x="352" y="340" fill="#67e8f9" font-family="monospace" font-size="11">MODEL ENGINE</text>
+  <text x="352" y="362" fill="#e2e8f0" font-family="sans-serif" font-size="13" font-weight="600">ML Risk Estimator</text>
+
+  <rect x="526" y="314" width="174" height="66" rx="10" fill="#0b1120" stroke="#8b5cf6" stroke-opacity="0.3"/>
+  <text x="544" y="340" fill="#c4b5fd" font-family="monospace" font-size="11">OUTPUT</text>
+  <text x="544" y="362" fill="#e2e8f0" font-family="sans-serif" font-size="13" font-weight="600">Predictive Insights</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090b16"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="420" rx="36" fill="url(#core)"/>
+  <circle cx="210" cy="210" r="165" stroke="url(#ring)" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="210" cy="210" r="132" stroke="url(#ring)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="210" cy="210" r="96" fill="#0f152c" stroke="url(#ring)" stroke-width="2"/>
+
+  <!-- Neural nodes -->
+  <line x1="108" y1="138" x2="156" y2="174" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="312" y1="138" x2="264" y2="174" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="112" y1="292" x2="158" y2="250" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="308" y1="292" x2="262" y2="250" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="108" cy="138" r="6" fill="#a78bfa"/>
+  <circle cx="312" cy="138" r="6" fill="#60a5fa"/>
+  <circle cx="112" cy="292" r="6" fill="#38bdf8"/>
+  <circle cx="308" cy="292" r="6" fill="#c084fc"/>
+
+  <!-- Monogram -->
+  <text x="210" y="226" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="64" font-weight="700" letter-spacing="4">SK</text>
+  <text x="210" y="346" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13" letter-spacing="2">AI / ML ENGINEER</text>
+</svg>

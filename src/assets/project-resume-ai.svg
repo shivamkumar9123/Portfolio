@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f1f"/>
+      <stop offset="100%" stop-color="#14112b"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg1)"/>
+  <circle cx="660" cy="80" r="140" fill="#8b5cf6" fill-opacity="0.14"/>
+  <circle cx="150" cy="400" r="160" fill="#3b82f6" fill-opacity="0.12"/>
+  <rect x="44" y="42" width="712" height="396" rx="16" fill="#0f1529" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="44" rx="16" fill="#151d36"/>
+  <circle cx="72" cy="64" r="6" fill="#ef4444" fill-opacity="0.8"/>
+  <circle cx="94" cy="64" r="6" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="116" cy="64" r="6" fill="#10b981" fill-opacity="0.8"/>
+  <text x="148" y="69" fill="#94a3b8" font-family="monospace" font-size="13">resume-matcher.ai / screening-engine</text>
+
+  <!-- Left panel: Resume Document -->
+  <rect x="74" y="114" width="280" height="292" rx="12" fill="#131b33" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="96" y="146" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Candidate Resume Parser</text>
+  <rect x="96" y="166" width="170" height="10" rx="5" fill="#475569"/>
+  <rect x="96" y="186" width="220" height="8" rx="4" fill="#334155"/>
+  <rect x="96" y="204" width="195" height="8" rx="4" fill="#334155"/>
+
+  <text x="96" y="242" fill="#a78bfa" font-family="monospace" font-size="11">EXTRACTED SKILLS</text>
+  <rect x="96" y="256" width="68" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="111" y="272" fill="#ddd6fe" font-family="sans-serif" font-size="11">Python</text>
+  <rect x="172" y="256" width="54" height="24" rx="12" fill="#3b82f6" fill-opacity="0.22" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="187" y="272" fill="#bfdbfe" font-family="sans-serif" font-size="11">NLP</text>
+  <rect x="234" y="256" width="96" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="247" y="272" fill="#ddd6fe" font-family="sans-serif" font-size="11">Scikit-learn</text>
+
+  <rect x="96" y="290" width="76" height="24" rx="12" fill="#3b82f6" fill-opacity="0.22" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="112" y="306" fill="#bfdbfe" font-family="sans-serif" font-size="11">Pandas</text>
+  <rect x="180" y="290" width="84" height="24" rx="12" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <text x="195" y="306" fill="#a5f3fc" font-family="sans-serif" font-size="11">React.js</text>
+
+  <rect x="96" y="340" width="236" height="44" rx="10" fill="#0b1020" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="112" y="367" fill="#94a3b8" font-family="monospace" font-size="12">Tokenizing &amp; Vectorizing...</text>
+
+  <!-- Right panel: Compatibility Scoring -->
+  <rect x="382" y="114" width="344" height="292" rx="12" fill="#131b33" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <text x="406" y="146" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Job Compatibility Engine</text>
+
+  <circle cx="482" cy="235" r="56" stroke="#1e293b" stroke-width="12"/>
+  <circle cx="482" cy="235" r="56" stroke="url(#acc1)" stroke-width="12" stroke-dasharray="280 352" stroke-linecap="round" transform="rotate(-90 482 235)"/>
+  <text x="454" y="232" fill="#f8fafc" font-family="sans-serif" font-size="16" font-weight="700">MATCH</text>
+  <text x="457" y="252" fill="#a78bfa" font-family="monospace" font-size="12">SCORE</text>
+
+  <rect x="562" y="182" width="140" height="14" rx="7" fill="#1e293b"/>
+  <rect x="562" y="182" width="116" height="14" rx="7" fill="url(#acc1)"/>
+  <text x="562" y="174" fill="#94a3b8" font-family="sans-serif" font-size="11">Skill Alignment</text>
+
+  <rect x="562" y="224" width="140" height="14" rx="7" fill="#1e293b"/>
+  <rect x="562" y="224" width="102" height="14" rx="7" fill="#3b82f6"/>
+  <text x="562" y="216" fill="#94a3b8" font-family="sans-serif" font-size="11">Role Fit Index</text>
+
+  <rect x="562" y="266" width="140" height="14" rx="7" fill="#1e293b"/>
+  <rect x="562" y="266" width="90" height="14" rx="7" fill="#06b6d4"/>
+  <text x="562" y="258" fill="#94a3b8" font-family="sans-serif" font-size="11">Keyword Coverage</text>
+
+  <rect x="406" y="324" width="296" height="60" rx="10" fill="#0b1020" stroke="#8b5cf6" stroke-opacity="0.3"/>
+  <text x="424" y="349" fill="#c4b5fd" font-family="monospace" font-size="12">AI Insight Generator</text>
+  <text x="424" y="369" fill="#94a3b8" font-family="sans-serif" font-size="11">Highlights matched skills &amp; tailored gap recommendations</text>
+</svg>
